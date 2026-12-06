@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<title>Political Science & Constitution | 20 Question Mock Test</title>
+<meta name="description" content="Free 20-question Political Science and Indian Constitution mock test for TGT, PGT and UGC NET practice. No login required.">
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#131c31;--line:#293650;--text:#eef3ff;--muted:#a8b4ca;--blue:#78a9ff;--green:#42d392;--red:#ff737e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#17264a 0,#0b1020 55%);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:850px;margin:0 auto;padding:28px 16px 60px}.hero,.question,.result{background:rgba(19,28,49,.94);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px;box-shadow:0 12px 36px #0003}
+.kicker{color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(1.65rem,5vw,2.4rem);line-height:1.15;margin:8px 0}p{margin:8px 0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#0d1528;border:1px solid var(--line);padding:12px;border-radius:12px;text-align:center}.stat strong{display:block;font-size:1.35rem}.stat span{color:var(--muted);font-size:.78rem}
+.progress-wrap{height:8px;background:#26324a;border-radius:20px;overflow:hidden;margin-top:16px}.progress{height:100%;width:0;background:linear-gradient(90deg,#60a5fa,#42d392);transition:width .2s}
+.qhead{display:flex;justify-content:space-between;gap:12px;color:var(--blue);font-size:.82rem;font-weight:800;margin-bottom:12px}.qtitle{font-weight:700;margin-bottom:14px}
+.option{display:flex;gap:10px;align-items:flex-start;border:1px solid #34425e;border-radius:12px;padding:11px 12px;margin:8px 0;cursor:pointer;transition:.15s}.option:hover{border-color:var(--blue);background:#1a2944}.option input{margin-top:5px;accent-color:#78a9ff}.option:has(input:checked){border-color:var(--blue);background:#1a3154}
+button{border:0;border-radius:12px;padding:13px 18px;font-weight:800;font-size:1rem;cursor:pointer;background:linear-gradient(120deg,#3b82f6,#6366f1);color:white}
+button:disabled{opacity:.5;cursor:not-allowed}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.secondary{background:#263650;border:1px solid #435574}.result{display:none}.score{font-size:2.5rem;font-weight:900;color:var(--green)}.review-item{border-top:1px solid var(--line);padding:14px 0}.tag{font-size:.75rem;font-weight:800}.correct{color:var(--green)}.wrong{color:var(--red)}.explain{color:var(--muted);font-size:.92rem;margin-top:7px}.foot{text-align:center;color:#8391aa;font-size:.8rem;margin-top:25px}
+@media(max-width:520px){main{padding:16px 11px 40px}.hero,.question,.result{padding:16px}.stats{gap:6px}.stat{padding:9px 5px}.stat strong{font-size:1.15rem}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+<div class="kicker">Free practice test · No login required</div>
+<h1>Political Science & Indian Constitution</h1>
+<p>TGT / PGT / UGC NET स्तर का 20 प्रश्नों वाला अभ्यास टेस्ट। प्रत्येक प्रश्न 1 अंक का है। उत्तर चुनें और अंत में Submit Test दबाएँ।</p>
+<div class="stats">
+<div class="stat"><strong>20</strong><span>प्रश्न</span></div>
+<div class="stat"><strong>20</strong><span>कुल अंक</span></div>
+<div class="stat"><strong>—</strong><span>निगेटिव मार्किंग</span></div>
+</div>
+<div class="progress-wrap"><div class="progress" id="progress"></div></div>
+<p id="progressText">0 / 20 प्रश्न हल किए गए</p>
+</section>
+<form id="quiz"></form>
+<section class="hero">
+<div><strong>टेस्ट जमा करें</strong><p id="attemptText">आपने अभी 0 में से 20 प्रश्न हल किए हैं। अधूरे उत्तरों के साथ भी टेस्ट जमा कर सकते हैं।</p></div>
+<div class="actions"><button id="submit" type="button">Submit Test & View Result</button><button class="secondary" id="reset" type="button">Reset Test</button></div>
+</section>
+<section class="result" id="result" aria-live="polite"></section>
+<div class="foot">Made for exam practice · Suraj Pandey</div>
+</main>
+<script>
+const questions = [
+{q:"भारतीय संविधान का अनुच्छेद 324 किससे संबंधित है?",o:["वित्त आयोग","निर्वाचन आयोग","संघ लोक सेवा आयोग","नियंत्रक एवं महालेखा परीक्षक"],a:1,e:"अनुच्छेद 324 निर्वाचन आयोग को चुनावों के अधीक्षण, निर्देशन और नियंत्रण की शक्ति देता है।"},
+{q:"'Two Treatises of Government' के लेखक कौन हैं?",o:["Thomas Hobbes","John Locke","Rousseau","J.S. Mill"],a:1,e:"John Locke ने Two Treatises of Government में प्राकृतिक अधिकार और सीमित सरकार का समर्थन किया।"},
+{q:"'General Will' की अवधारणा किस विचारक से संबंधित है?",o:["Hobbes","Locke","Rousseau","Bentham"],a:2,e:"Rousseau ने The Social Contract (1762) में सामान्य इच्छा (General Will) की अवधारणा प्रस्तुत की।"},
+{q:"भारतीय संविधान में मौलिक अधिकार किस भाग में हैं?",o:["भाग II","भाग III","भाग IV","भाग IVA"],a:1,e:"मौलिक अधिकार भाग III, अनुच्छेद 12 से 35 में दिए गए हैं।"},
+{q:"भारत में धन विधेयक (Money Bill) को प्रमाणित कौन करता है?",o:["राष्ट्रपति","प्रधानमंत्री","लोकसभा अध्यक्ष","वित्त मंत्री"],a:2,e:"अनुच्छेद 110(3) के अनुसार किसी विधेयक के धन विधेयक होने पर लोकसभा अध्यक्ष का निर्णय अंतिम होता है।"},
+{q:"'The Constitution of Liberty' पुस्तक किसने लिखी?",o:["Isaiah Berlin","F.A. Hayek","John Rawls","T.H. Green"],a:1,e:"Friedrich Hayek की The Constitution of Liberty 1960 में प्रकाशित हुई थी।"},
+{q:"राज्य के नीति निदेशक तत्व किस देश के संविधान से प्रेरित हैं?",o:["अमेरिका","कनाडा","आयरलैंड","ब्रिटेन"],a:2,e:"DPSP आयरलैंड के संविधान से प्रेरित हैं। ये भाग IV में अनुच्छेद 36–51 में हैं।"},
+{q:"भारत के राष्ट्रपति के महाभियोग की प्रक्रिया किस अनुच्छेद में है?",o:["अनुच्छेद 52","अनुच्छेद 56","अनुच्छेद 61","अनुच्छेद 72"],a:2,e:"अनुच्छेद 61 राष्ट्रपति के महाभियोग की प्रक्रिया बताता है।"},
+{q:"'Two Concepts of Liberty' निबंध किसने लिखा?",o:["Isaiah Berlin","John Rawls","Karl Marx","Robert Nozick"],a:0,e:"Isaiah Berlin ने 1958 में Two Concepts of Liberty में Positive और Negative Liberty का अंतर स्पष्ट किया।"},
+{q:"भारतीय संविधान में संवैधानिक उपचारों का अधिकार किस अनुच्छेद में है?",o:["अनुच्छेद 19","अनुच्छेद 21","अनुच्छेद 32","अनुच्छेद 226"],a:2,e:"अनुच्छेद 32 के तहत मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जा सकते हैं।"},
+{q:"भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) का उल्लेख किस अनुच्छेद में है?",o:["अनुच्छेद 148","अनुच्छेद 280","अनुच्छेद 324","अनुच्छेद 315"],a:0,e:"अनुच्छेद 148 भारत के CAG के पद और नियुक्ति से संबंधित है।"},
+{q:"'A Theory of Justice' के लेखक कौन हैं?",o:["Robert Nozick","John Rawls","Michael Walzer","Ronald Dworkin"],a:1,e:"John Rawls की A Theory of Justice 1971 में प्रकाशित हुई। इसमें Justice as Fairness का सिद्धांत है।"},
+{q:"भारत में वित्त आयोग का गठन किस अनुच्छेद के तहत होता है?",o:["अनुच्छेद 263","अनुच्छेद 280","अनुच्छेद 300","अनुच्छेद 324"],a:1,e:"अनुच्छेद 280 राष्ट्रपति को वित्त आयोग गठित करने का प्रावधान देता है।"},
+{q:"भारतीय संविधान में मूल कर्तव्य किस संशोधन द्वारा जोड़े गए?",o:["42वाँ संशोधन","44वाँ संशोधन","52वाँ संशोधन","73वाँ संशोधन"],a:0,e:"42वें संविधान संशोधन अधिनियम, 1976 द्वारा भाग IVA और अनुच्छेद 51A जोड़े गए।"},
+{q:"'Leviathan' पुस्तक के लेखक कौन हैं?",o:["John Locke","Thomas Hobbes","Rousseau","Montesquieu"],a:1,e:"Thomas Hobbes की Leviathan 1651 में प्रकाशित हुई। उन्होंने निरंकुश संप्रभु सत्ता का समर्थन किया।"},
+{q:"भारत में मंत्रिपरिषद सामूहिक रूप से किसके प्रति उत्तरदायी होती है?",o:["राष्ट्रपति","राज्यसभा","लोकसभा","सर्वोच्च न्यायालय"],a:2,e:"अनुच्छेद 75(3) के अनुसार केंद्रीय मंत्रिपरिषद लोकसभा के प्रति सामूहिक रूप से उत्तरदायी होती है।"},
+{q:"'On Liberty' पुस्तक किसने लिखी?",o:["J.S. Mill","T.H. Green","Hegel","Karl Marx"],a:0,e:"John Stuart Mill की On Liberty 1859 में प्रकाशित हुई।"},
+{q:"संविधान संशोधन की प्रक्रिया किस अनुच्छेद में दी गई है?",o:["अनुच्छेद 352","अनुच्छेद 356","अनुच्छेद 368","अनुच्छेद 370"],a:2,e:"अनुच्छेद 368 संसद की संविधान संशोधन शक्ति और प्रक्रिया से संबंधित है।"},
+{q:"भारत में निर्वाचन आयोग की स्थापना कब हुई?",o:["26 जनवरी 1950","25 जनवरी 1950","15 अगस्त 1947","26 नवंबर 1949"],a:1,e:"भारत का निर्वाचन आयोग 25 जनवरी 1950 को स्थापित हुआ। इसी दिन राष्ट्रीय मतदाता दिवस मनाया जाता है।"},
+{q:"'Justice, Liberty, Equality and Fraternity' किसका हिस्सा हैं?",o:["मौलिक अधिकार","प्रस्तावना","मूल कर्तव्य","नीति निदेशक तत्व"],a:1,e:"ये चारों आदर्श भारतीय संविधान की प्रस्तावना में उल्लिखित हैं।"}
+];
+const quiz=document.getElementById('quiz');
+const letters=['A','B','C','D'];
+questions.forEach((q,i)=>{
+ const section=document.createElement('section');section.className='question';
+ const head=document.createElement('div');head.className='qhead';head.innerHTML='<span>QUESTION '+(i+1)+' / 20</span><span>1 MARK</span>';
+ const title=document.createElement('div');title.className='qtitle';title.textContent=q.q;section.append(head,title);
+ q.o.forEach((option,j)=>{
+  const label=document.createElement('label');label.className='option';
+  const input=document.createElement('input');input.type='radio';input.name='q'+i;input.value=String(j);input.addEventListener('change',updateProgress);
+  const span=document.createElement('span');span.textContent=letters[j]+'. '+option;label.append(input,span);section.append(label);
+ });
+ quiz.append(section);
+});
+function updateProgress(){const n=questions.filter((q,i)=>quiz.querySelector('input[name="q'+i+'"]:checked')).length;document.getElementById('progress').style.width=(n/20*100)+'%';document.getElementById('progressText').textContent=n+' / 20 प्रश्न हल किए गए';document.getElementById('attemptText').textContent='आपने अभी '+n+' में से 20 प्रश्न हल किए हैं। अधूरे उत्तरों के साथ भी टेस्ट जमा कर सकते हैं।';}
+document.getElementById('submit').addEventListener('click',()=>{
+ const answers=questions.map((q,i)=>{const el=quiz.querySelector('input[name="q'+i+'"]:checked');return el?Number(el.value):null;});
+ const score=answers.reduce((s,a,i)=>s+(a===questions[i].a?1:0),0),attempted=answers.filter(a=>a!==null).length;
+ const result=document.getElementById('result');result.style.display='block';
+ let html='<div class="kicker">Your result</div><div class="score">'+score+' / 20</div><h2>'+Math.round(score/20*100)+'% Score</h2><p>सही: '+score+' · गलत: '+(attempted-score)+' · छोड़े: '+(20-attempted)+'</p><h3>Answer Review</h3>';
+ questions.forEach((q,i)=>{const ok=answers[i]===q.a;html+='<div class="review-item"><div class="tag '+(ok?'correct':answers[i]===null?'':'wrong')+'">Q'+(i+1)+' · '+(ok?'CORRECT':answers[i]===null?'NOT ATTEMPTED':'INCORRECT')+'</div><strong>'+q.q+'</strong><p class="explain">सही उत्तर: '+letters[q.a]+'. '+q.o[q.a]+'</p>'+(answers[i]!==null&&!ok?'<p class="explain">आपका उत्तर: '+letters[answers[i]]+'. '+q.o[answers[i]]+'</p>':'')+'<p class="explain">'+q.e+'</p></div>';});
+ result.innerHTML=html;result.scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('reset').addEventListener('click',()=>{quiz.reset();document.getElementById('result').style.display='none';updateProgress();window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+</body></html>
